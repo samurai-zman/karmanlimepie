@@ -1,0 +1,472 @@
+(kicad_sch
+	(version 20261130)
+	(generator "eeschema")
+	(generator_version "10.99")
+	(uuid "c9ab4147-4938-4235-82c9-0db957c2ea53")
+	(paper "A4")
+	(title_block
+		(title "ESP32-S3 Dev")
+		(date "2025-04-11")
+		(rev "1.0")
+		(company "Electgpl")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 95.25 68.58) (xy 118.11 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ab59ae1-68e3-44f0-b5f1-26139193485e")
+	)
+	(wire
+		(pts
+			(xy 95.25 66.04) (xy 118.11 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "939144fb-2c84-473d-95f1-6e88c2fbed8a")
+	)
+	(sheet
+		(at 62.23 63.5)
+		(size 33.02 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7747c90c-7a08-4111-88ab-c211d7f07c5d")
+		(property "Sheetname" "USB and Power"
+			(at 62.23 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_management.kicad_sch"
+			(at 62.23 71.0696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D_P" output
+			(at 95.25 68.58 0)
+			(uuid "a7912ff0-d310-4057-b376-bc3f98f0ebba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D_M" output
+			(at 95.25 66.04 0)
+			(uuid "865b0898-a392-4708-8809-09750d45642c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "SlopTM32"
+				(path "/c9ab4147-4938-4235-82c9-0db957c2ea53"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 118.11 63.5)
+		(size 90.17 73.66)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a9afde46-2cdf-4a76-821e-33d00ea1d786")
+		(property "Sheetname" "MCU"
+			(at 118.11 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "stm32h7_mcu.kicad_sch"
+			(at 179.832 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 118.11 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "I2C1_INT" input
+			(at 165.1 137.16 270)
+			(uuid "8662de73-8aed-473e-a85e-48dfe7f52813")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C1_SCL" input
+			(at 170.18 137.16 270)
+			(uuid "7a1f55df-1347-408b-bccc-252697f5de3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C1_SDA" input
+			(at 167.64 137.16 270)
+			(uuid "0ffab520-2973-4a75-a0f0-fc86774e229b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C2_SDA" input
+			(at 208.28 110.49 0)
+			(uuid "df2a0d5d-7b49-44b5-9262-e2ef2a66b738")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C2_SCL" input
+			(at 208.28 107.95 0)
+			(uuid "a1658d50-0371-431f-9995-fd4a46de95b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C2_INT" input
+			(at 208.28 118.11 0)
+			(uuid "1c9941af-ce29-40c1-9493-45bcf07bbb42")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI2_MOSI" input
+			(at 208.28 71.12 0)
+			(uuid "41081733-1894-470b-a37e-8b60fa68d172")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI2_SCK" input
+			(at 208.28 66.04 0)
+			(uuid "16f63dab-8e52-460d-93fe-44b8f9168f02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI2_NSS" input
+			(at 208.28 73.66 0)
+			(uuid "e7257e83-d812-47b8-af44-870f97965caf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI2_MISO" input
+			(at 208.28 68.58 0)
+			(uuid "57b033ff-865d-4779-81d5-09a394d26dd7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_MISO" input
+			(at 190.5 137.16 270)
+			(uuid "8cae3131-e647-46c1-9952-b1e9031e893f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_NSS" input
+			(at 185.42 137.16 270)
+			(uuid "745419bf-2adb-493b-a29e-4966c526f986")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_SCK" input
+			(at 193.04 137.16 270)
+			(uuid "c5d3dc5d-69cd-4c3b-884a-4a249f3447c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_MOSI" input
+			(at 187.96 137.16 270)
+			(uuid "2567dcf0-b67d-4eb6-a2d5-bcc22f68a3ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TXRX_DIO0" input
+			(at 208.28 91.44 0)
+			(uuid "7795a485-bd9b-493a-8d1b-92d5dac027b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S1_WS" input
+			(at 144.78 137.16 270)
+			(uuid "bc170c79-e596-40b1-adcb-ea3a0e44ed43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S1_CK" input
+			(at 149.86 137.16 270)
+			(uuid "8ac5b6d2-1a40-43c8-8453-069fbb917e8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S1_SDI" input
+			(at 147.32 137.16 270)
+			(uuid "dea9d750-f30c-4cc2-a036-9df0d6475942")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TXRX_DIO1" input
+			(at 208.28 88.9 0)
+			(uuid "3df696e7-0894-48b4-a694-665cac7ca06a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S1_SD" input
+			(at 142.24 137.16 270)
+			(uuid "72b57e2b-712b-4702-9658-addda90cf514")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C4_INT" input
+			(at 153.67 137.16 270)
+			(uuid "b6f1dbde-7d77-449c-91f1-8f53f252317b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C4_SDA" input
+			(at 156.21 137.16 270)
+			(uuid "72e2dcdb-df99-46de-a395-9aa4f354cca0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C4_SCL" input
+			(at 158.75 137.16 270)
+			(uuid "094bd4bd-2634-4dcc-b71e-715ed6fa1e8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S1_SDO" input
+			(at 139.7 137.16 270)
+			(uuid "b558cdee-9269-4997-9ddb-cb89756578e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+3V3_MCUIN" input
+			(at 118.11 121.92 180)
+			(uuid "7daf0514-cc85-4204-a422-655108fa3f6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART5_RTS" input
+			(at 208.28 123.19 0)
+			(uuid "80df5d03-08d3-4536-b044-3cb8e1c5fdd9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART5_CTS" input
+			(at 208.28 125.73 0)
+			(uuid "9184253a-affa-415e-bc29-fb3c3998159c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART5_RX" input
+			(at 208.28 113.03 0)
+			(uuid "76363f16-7fe8-49af-9085-c3a6a118ca84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART5_TX" input
+			(at 208.28 115.57 0)
+			(uuid "f1589bda-c170-4ce3-8a75-18530d982be1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USBFS_DN" input
+			(at 118.11 66.04 180)
+			(uuid "72e2174e-dc97-45af-950f-526510726d15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USBFS_DP" input
+			(at 118.11 68.58 180)
+			(uuid "adbf8a8b-d708-4771-bb16-7e10d6b44d71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SlopTM32"
+				(path "/c9ab4147-4938-4235-82c9-0db957c2ea53"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

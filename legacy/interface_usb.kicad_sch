@@ -1,0 +1,32 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d1f0382e-a3bd-4aad-9286-9696fcdbdf68")
+	(paper "A4")
+	(lib_symbols)
+	(rectangle
+		(start 20.955 17.78)
+		(end 220.98 162.56)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bfa7ec86-a5be-417f-8db1-d9d5c2894997")
+	)
+	(text "Programming USB"
+		(exclude_from_sim no)
+		(at 64.262 28.194 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 1.016)
+				(bold yes)
+			)
+		)
+		(uuid "bd6f8da7-aee1-499e-9b62-8e3a2146d609")
+	)
+)

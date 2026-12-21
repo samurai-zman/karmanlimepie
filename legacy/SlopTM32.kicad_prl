@@ -60,7 +60,7 @@
       "ly_points",
       "via_stitching"
     ],
-    "visible_layers": "00000000_00000000_55555555_f7555555",
+    "visible_layers": "00000000_00000000_55555555_f755557f",
     "zone_display_mode": 0
   },
   "git": {
@@ -142,7 +142,20 @@
   },
   "open_jobsets": [],
   "project": {
-    "files": []
+    "files": [
+      {
+        "name": "SlopTM32.kicad_pcb",
+        "open": false,
+        "window": {
+          "display": 1,
+          "maximized": false,
+          "pos_x": -1927,
+          "pos_y": 0,
+          "size_x": 974,
+          "size_y": 523
+        }
+      }
+    ]
   },
   "schematic": {
     "hierarchy_collapsed": [],

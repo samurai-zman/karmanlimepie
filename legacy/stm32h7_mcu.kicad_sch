@@ -863,10 +863,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x07"
+		(symbol "Connector:Conn_ARM_JTAG_SWD_10"
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -874,23 +873,25 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 10.16 0)
+				(at -2.54 16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify right)
 				)
 			)
-			(property "Value" "Conn_01x07"
-				(at 0 -10.16 0)
+			(property "Value" "Conn_ARM_JTAG_SWD_10"
+				(at -2.54 13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify right bottom)
 				)
 			)
 			(property "Footprint" ""
@@ -904,7 +905,18 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf"
+				(at -8.89 -31.75 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -915,7 +927,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "ki_keywords" "Cortex Debug Connector ARM SWD JTAG"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -926,7 +938,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "connector"
+			(property "ki_fp_filters" "PinHeader?2x05?P1.27mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -937,21 +949,10 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x07_1_1"
+			(symbol "Conn_ARM_JTAG_SWD_10_0_1"
 				(rectangle
-					(start -1.27 8.89)
-					(end 1.27 -8.89)
+					(start -10.16 12.7)
+					(end 10.16 -12.7)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -961,10 +962,10 @@
 					)
 				)
 				(rectangle
-					(start -1.27 7.747)
-					(end 0 7.493)
+					(start -2.794 -12.7)
+					(end -2.286 -11.684)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -972,10 +973,10 @@
 					)
 				)
 				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
+					(start -0.254 12.7)
+					(end 0.254 11.684)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -983,10 +984,10 @@
 					)
 				)
 				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
+					(start -0.254 -12.7)
+					(end 0.254 -11.684)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -994,10 +995,10 @@
 					)
 				)
 				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
+					(start 9.144 2.286)
+					(end 10.16 2.794)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -1005,10 +1006,10 @@
 					)
 				)
 				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
+					(start 10.16 7.874)
+					(end 9.144 7.366)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -1016,10 +1017,10 @@
 					)
 				)
 				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
+					(start 10.16 -0.254)
+					(end 9.144 0.254)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -1027,20 +1028,33 @@
 					)
 				)
 				(rectangle
-					(start -1.27 -7.493)
-					(end 0 -7.747)
+					(start 10.16 -2.794)
+					(end 9.144 -2.286)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(pin passive line
-					(at -5.08 7.62 0)
-					(length 3.81)
-					(name "Pin_1"
+			)
+			(symbol "Conn_ARM_JTAG_SWD_10_1_1"
+				(rectangle
+					(start 9.144 -5.334)
+					(end 10.16 -4.826)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "VTref"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1055,10 +1069,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_2"
+				(pin bidirectional line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "SWDIO/TMS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1073,10 +1087,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_3"
+				(pin power_in line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1091,10 +1105,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_4"
+				(pin output line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "SWCLK/TCK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1110,9 +1124,10 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_5"
+					(at 0 -15.24 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1127,10 +1142,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_6"
+				(pin input line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "SWO/TDO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1145,10 +1160,11 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_7"
+				(pin no_connect line
+					(at -10.16 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "KEY"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1156,6 +1172,60 @@
 						)
 					)
 					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -5.08 180)
+					(length 2.54)
+					(name "NC/TDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -15.24 90)
+					(length 2.54)
+					(name "GNDDetect"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 7.62 180)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10859,7 +10929,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 224.79) (xy 383.54 224.79)
+			(xy 356.87 226.06) (xy 369.57 226.06)
 		)
 		(stroke
 			(width 0)
@@ -11299,7 +11369,7 @@
 	)
 	(wire
 		(pts
-			(xy 383.54 214.63) (xy 370.84 214.63)
+			(xy 331.47 213.36) (xy 344.17 213.36)
 		)
 		(stroke
 			(width 0)
@@ -11459,7 +11529,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 222.25) (xy 383.54 222.25)
+			(xy 356.87 233.68) (xy 369.57 233.68)
 		)
 		(stroke
 			(width 0)
@@ -11669,7 +11739,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 219.71) (xy 383.54 219.71)
+			(xy 356.87 231.14) (xy 369.57 231.14)
 		)
 		(stroke
 			(width 0)
@@ -11689,7 +11759,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 217.17) (xy 383.54 217.17)
+			(xy 356.87 220.98) (xy 369.57 220.98)
 		)
 		(stroke
 			(width 0)
@@ -11896,16 +11966,6 @@
 			(type default)
 		)
 		(uuid "aa7ebe57-e6b3-4f79-a5b6-671652c415a3")
-	)
-	(wire
-		(pts
-			(xy 386.08 227.33) (xy 370.84 227.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab17293b-4658-432f-8647-7f9c0f6bfe02")
 	)
 	(wire
 		(pts
@@ -12199,7 +12259,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 229.87) (xy 383.54 229.87)
+			(xy 356.87 228.6) (xy 369.57 228.6)
 		)
 		(stroke
 			(width 0)
@@ -12911,13 +12971,13 @@
 		(uuid "34e9bf26-4d66-4948-abe7-42ceaf94cd11")
 	)
 	(label "+3V3_MCU"
-		(at 383.54 214.63 180)
+		(at 331.47 213.36 0)
 		(effects
 			(font
 				(face "KiCad Font")
 				(size 1.016 1.016)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "3813b2e8-6ffa-4cb4-bae5-f8f1daedd342")
 	)
@@ -12931,6 +12991,18 @@
 			(justify right bottom)
 		)
 		(uuid "38c0e80c-ffa9-4970-b748-32bca3bdef48")
+		(property "Netclass" "USB"
+			(at 175.26 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify right)
+			)
+		)
 	)
 	(label "SPI4_MISO"
 		(at 53.34 219.71 0)
@@ -12999,7 +13071,7 @@
 		(uuid "453eae5b-664e-4268-b868-aee95a263fb5")
 	)
 	(label "!NRST"
-		(at 383.54 217.17 180)
+		(at 369.57 220.98 180)
 		(effects
 			(font
 				(face "KiCad Font")
@@ -13041,6 +13113,18 @@
 			(justify right bottom)
 		)
 		(uuid "55d7eb5b-deec-414f-a353-f9781abef0fe")
+		(property "Netclass" "USB"
+			(at 175.26 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify right)
+			)
+		)
 	)
 	(label "LED_R"
 		(at 67.31 130.81 0)
@@ -13417,7 +13501,7 @@
 		(uuid "97f90786-29f2-4e22-bcae-63ab3ec44a61")
 	)
 	(label "TDO{slash}SDO"
-		(at 383.54 219.71 180)
+		(at 369.57 231.14 180)
 		(effects
 			(font
 				(face "KiCad Font")
@@ -13582,7 +13666,7 @@
 		(uuid "b927e546-d11e-4ea5-b874-fb1999ee5b2a")
 	)
 	(label "TCK{slash}SCK"
-		(at 383.54 224.79 180)
+		(at 369.57 226.06 180)
 		(effects
 			(font
 				(face "KiCad Font")
@@ -13692,7 +13776,7 @@
 		(uuid "cff6192b-7702-411a-b432-01748b1d5433")
 	)
 	(label "TDI{slash}SDI"
-		(at 383.54 222.25 180)
+		(at 369.57 233.68 180)
 		(effects
 			(font
 				(face "KiCad Font")
@@ -13747,7 +13831,7 @@
 		(uuid "d543f68d-9fa3-4543-a4de-e5447f7459d1")
 	)
 	(label "TMS{slash}SWD"
-		(at 383.54 229.87 180)
+		(at 369.57 228.6 180)
 		(effects
 			(font
 				(face "KiCad Font")
@@ -16183,104 +16267,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x07")
-		(at 365.76 222.25 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1556bdf7-5c86-4268-a6b4-280cefe31091")
-		(property "Reference" "J1"
-			(at 363.22 220.9799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x07"
-			(at 363.22 223.5199 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical"
-			(at 365.76 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 365.76 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 365.76 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "f5c3d63d-67de-4317-ba94-152662213774")
-		)
-		(pin "1"
-			(uuid "a8cea408-02ae-458d-8410-cadbe6822b47")
-		)
-		(pin "2"
-			(uuid "01d2c18b-79e0-461a-b36a-7881ee62318f")
-		)
-		(pin "3"
-			(uuid "9737ca28-7186-41af-b305-dbe39f751e1c")
-		)
-		(pin "7"
-			(uuid "105833e6-ddf4-46e6-ace5-c1b52d6c4b83")
-		)
-		(pin "6"
-			(uuid "6001657a-5ab5-4f7a-be58-f7acdd124199")
-		)
-		(pin "4"
-			(uuid "61eb2106-7dcf-446f-a713-142880481825")
-		)
-		(instances
-			(project "SlopTM32"
-				(path "/c9ab4147-4938-4235-82c9-0db957c2ea53/a9afde46-2cdf-4a76-821e-33d00ea1d786"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_SparkFun-Connector:Conn_01x01_P2.54mm")
 		(at 48.26 196.85 0)
 		(mirror y)
@@ -16434,6 +16420,112 @@
 			(project "SlopTM32"
 				(path "/c9ab4147-4938-4235-82c9-0db957c2ea53/a9afde46-2cdf-4a76-821e-33d00ea1d786"
 					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_ARM_JTAG_SWD_10")
+		(at 344.17 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a58b07b-df79-4d78-bc0c-9c1fb267f835")
+		(property "Reference" "J56"
+			(at 332.74 227.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_ARM_JTAG_SWD_10"
+			(at 332.74 229.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD"
+			(at 344.17 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf"
+			(at 335.28 260.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"
+			(at 344.17 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "130f11b9-36eb-43f6-8b1b-d81f34557456")
+		)
+		(pin "2"
+			(uuid "f64601ed-b485-4154-875b-1312475c36e2")
+		)
+		(pin "3"
+			(uuid "4e73673a-60d0-4fe0-ad11-509f18a8cf19")
+		)
+		(pin "4"
+			(uuid "e01f6fbc-c288-48f4-b9f5-8a6623e05baf")
+		)
+		(pin "5"
+			(uuid "8958da6d-e864-4ebc-8672-7ee522d1fc96")
+		)
+		(pin "6"
+			(uuid "a197caf7-6209-4a6e-9189-db49a5c5bdcc")
+		)
+		(pin "7"
+			(uuid "89e9f1d5-dd07-4283-bc4b-2ea37cf7587d")
+		)
+		(pin "8"
+			(uuid "15436005-2049-470d-98be-04a5e8992d6d")
+		)
+		(pin "9"
+			(uuid "e39ba353-e5ed-441b-ba13-334582924f9c")
+		)
+		(pin "10"
+			(uuid "bbb361b2-2abe-4dee-9d89-6ddf7f739faa")
+		)
+		(instances
+			(project "SlopTM32"
+				(path "/c9ab4147-4938-4235-82c9-0db957c2ea53/a9afde46-2cdf-4a76-821e-33d00ea1d786"
+					(reference "J56")
 					(unit 1)
 				)
 			)
@@ -26445,7 +26537,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 386.08 227.33 0)
+		(at 344.17 243.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26455,7 +26547,7 @@
 		(dnp no)
 		(uuid "973413a8-d547-4e6c-804c-f43483b2d490")
 		(property "Reference" "#PWR097"
-			(at 386.08 233.68 0)
+			(at 344.17 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26467,7 +26559,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 388.62 229.87 0)
+			(at 346.71 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26478,7 +26570,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 386.08 227.33 0)
+			(at 344.17 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26489,7 +26581,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 386.08 227.33 0)
+			(at 344.17 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26500,7 +26592,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 386.08 227.33 0)
+			(at 344.17 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

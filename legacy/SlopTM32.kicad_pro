@@ -850,7 +850,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "production/THICC/",
+      "plot": "production/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "SlopTM32.step",

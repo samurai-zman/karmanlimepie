@@ -1,0 +1,24 @@
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\SlopTM32\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\SlopTM32\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\SlopTM32\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\SlopTM32\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\SlopTM32\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\SlopTM32\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\SlopTM32\production'.
+Error: Failed to create file 'C:\Users\sara9\Downloads'.
+Error: Failed to create file 'C:\Users\sara9\Downloads'.
+Error: Failed to create file 'C:\Users\sara9\Downloads'.
+Error: Failed to create file 'C:\Users\sara9\Downloads'.
+Error: Failed to create file 'C:\Users\sara9\Downloads'.
+Error: Failed to create file 'C:\Users\sara9\Downloads'.
+Error: Failed to create file 'C:\Users\sara9\Downloads'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\karmanlimepie\legacy\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\karmanlimepie\legacy\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\karmanlimepie\legacy\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\karmanlimepie\legacy\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\karmanlimepie\legacy\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\karmanlimepie\legacy\production'.
+Error: Failed to create file 'C:\Users\sara9\Documents\KiCad\projects\karmanlimepie\legacy\production'.
+Info: Done.
+Info: Done.
+Info: Done.

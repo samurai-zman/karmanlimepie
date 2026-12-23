@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 5,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [
@@ -18,7 +18,7 @@
       "shapes": 1.0,
       "tracks": 1.0,
       "vias": 1.0,
-      "zones": 0.12999999523162842
+      "zones": 1.0
     },
     "prototype_zone_fills": false,
     "selection_filter": {
@@ -142,7 +142,20 @@
   },
   "open_jobsets": [],
   "project": {
-    "files": []
+    "files": [
+      {
+        "name": "SlopTM32.kicad_pcb",
+        "open": true,
+        "window": {
+          "display": 1,
+          "maximized": false,
+          "pos_x": 473,
+          "pos_y": 254,
+          "size_x": 974,
+          "size_y": 523
+        }
+      }
+    ]
   },
   "schematic": {
     "hierarchy_collapsed": [],
